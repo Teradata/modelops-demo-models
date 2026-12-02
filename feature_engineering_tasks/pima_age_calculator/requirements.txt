@@ -1,3 +1,6 @@
-teradatamodelops>=7.3.5
-numpy>=1.26.4
-pandas>=3.0.1
+teradatamodelops>=7.3.6
+numpy==1.26.4; python_version < "3.11"
+numpy>=2.4.6; python_version == "3.11"
+numpy>=2.5.3; python_version >= "3.12"
+pandas==2.3.3; python_version < "3.11"
+pandas>=3.0.6; python_version >= "3.11"

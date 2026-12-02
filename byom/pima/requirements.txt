@@ -1,3 +1,4 @@
-teradatamodelops>=7.3.5
+teradatamodelops>=7.3.6
 scikit-learn==1.6.1
-matplotlib>=3.10.8
+matplotlib>=3.10.9; python_version < "3.11"
+matplotlib>=3.11.2; python_version >= "3.11"
